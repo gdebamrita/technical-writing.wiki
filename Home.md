@@ -9,3 +9,4 @@ Welcome to the technical-writing wiki!
 |Green|Freshness|
 |Pink|Care and femininity|
 
+[click here](mailto:ghoshdebamrita@gmail.com)
